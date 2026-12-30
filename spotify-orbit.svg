@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="208" viewBox="0 0 960 208" role="img" aria-labelledby="title desc">
+  <title id="title">Prachi's Spotify listening card</title>
+  <desc id="desc">A midnight-purple Spotify card with a glowing green play button, animated equalizer bars, and original phrases drifting like a lyric ticker.</desc>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#211b36"/><stop offset="1" stop-color="#13111c"/></linearGradient>
+    <linearGradient id="line" x1="0" x2="1"><stop stop-color="#7ce8ff"/><stop offset=".5" stop-color="#c49bff"/><stop offset="1" stop-color="#ff9ec7"/></linearGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <clipPath id="ticker"><rect x="260" y="56" width="626" height="105" rx="12"/></clipPath>
+    <style>
+      .bar { transform-box: fill-box; transform-origin: center; animation: pulse 1s ease-in-out infinite alternate; }
+      .b2 { animation-delay: -.3s } .b3 { animation-delay: -.65s } .b4 { animation-delay: -.15s } .b5 { animation-delay: -.5s }
+      .track { animation: drift 12s linear infinite; }
+      .note { animation: float 3.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      @keyframes pulse { from { transform: scaleY(.35); opacity: .6 } to { transform: scaleY(1); opacity: 1 } }
+      @keyframes drift { from { transform: translateY(0) } to { transform: translateY(-104px) } }
+      @keyframes float { 0%,100% { transform: translateY(0) rotate(-3deg) } 50% { transform: translateY(-5px) rotate(3deg) } }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="956" height="204" rx="24" fill="url(#panel)" stroke="#c49bff" stroke-opacity=".32" stroke-width="2"/>
+  <circle cx="101" cy="104" r="64" fill="#1db954" opacity=".12" filter="url(#glow)"/>
+  <circle cx="101" cy="104" r="42" fill="#1db954"/>
+  <path d="M91 82v44l37-22z" fill="#13111c"/>
+  <text x="168" y="69" fill="#7ce8ff" font-family="ui-monospace,Consolas,monospace" font-size="13" letter-spacing="2">PRACHI'S SOUNDTRACK</text>
+  <text x="168" y="105" fill="#f5efff" font-family="Arial,sans-serif" font-size="27" font-weight="700">Spotify, on repeat</text>
+  <text x="168" y="132" fill="#b9afca" font-family="Arial,sans-serif" font-size="15">little songs · big ideas · cozy coding hours</text>
+  <g transform="translate(184 163)" fill="#1ed760">
+    <rect class="bar" x="0" y="-10" width="5" height="18" rx="2"/><rect class="bar b2" x="10" y="-10" width="5" height="18" rx="2"/><rect class="bar b3" x="20" y="-10" width="5" height="18" rx="2"/><rect class="bar b4" x="30" y="-10" width="5" height="18" rx="2"/><rect class="bar b5" x="40" y="-10" width="5" height="18" rx="2"/>
+  </g>
+  <g clip-path="url(#ticker)" font-family="ui-monospace,Consolas,monospace" font-size="17" font-weight="600">
+    <g class="track">
+      <text x="282" y="83" fill="url(#line)">soft focus ✦ bright ideas ✦ one more little experiment ✦</text>
+      <text x="282" y="121" fill="#f0d7ff">headphones on · imagination up · let the colors flow</text>
+      <text x="282" y="159" fill="#a8efff">tiny sparks in the code · big dreams in the queue</text>
+      <text x="282" y="187" fill="url(#line)">soft focus ✦ bright ideas ✦ one more little experiment ✦</text>
+      <text x="282" y="225" fill="#f0d7ff">headphones on · imagination up · let the colors flow</text>
+      <text x="282" y="263" fill="#a8efff">tiny sparks in the code · big dreams in the queue</text>
+    </g>
+  </g>
+  <text class="note" x="904" y="55" fill="#ff9ec7" font-size="21">✦</text>
+  <circle cx="913" cy="167" r="3" fill="#7ce8ff" opacity=".85"/>
+</svg>

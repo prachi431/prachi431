@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="116" viewBox="0 0 720 116" role="img" aria-labelledby="title desc">
+  <title id="title">Air doodle loop</title>
+  <desc id="desc">A pastel line draws, pauses, and erases in a continuous loop while a glowing dot follows the stroke.</desc>
+  <defs>
+    <linearGradient id="line" x1="0" x2="1"><stop stop-color="#7ce8ff"/><stop offset=".5" stop-color="#c49bff"/><stop offset="1" stop-color="#ff9ec7"/></linearGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <path id="scribble" d="M35 70 C52 26 69 24 82 58 S108 93 120 49 S147 27 161 63 S186 89 201 52 S229 25 243 59 S269 87 283 50 S310 29 324 63 S349 88 364 52 S389 27 404 59 S431 87 446 50 S472 29 487 62 S514 90 528 49 S556 24 570 60 S597 90 612 53 S645 28 680 60"/>
+    <style>
+      .stroke { fill:none; stroke:url(#line); stroke-width:5; stroke-linecap:round; stroke-linejoin:round; stroke-dasharray:760; stroke-dashoffset:760; animation: trace 8s ease-in-out infinite; }
+      .tip { offset-path:path('M35 70 C52 26 69 24 82 58 S108 93 120 49 S147 27 161 63 S186 89 201 52 S229 25 243 59 S269 87 283 50 S310 29 324 63 S349 88 364 52 S389 27 404 59 S431 87 446 50 S472 29 487 62 S514 90 528 49 S556 24 570 60 S597 90 612 53 S645 28 680 60'); offset-distance:0%; animation: travel 8s ease-in-out infinite; }
+      @keyframes trace { 0%,8% { stroke-dashoffset:760; opacity:.15 } 42%,62% { stroke-dashoffset:0; opacity:1 } 92%,100% { stroke-dashoffset:-760; opacity:.12 } }
+      @keyframes travel { 0%,8% { offset-distance:0%;opacity:0 } 10%,42%,62%,92% { opacity:1 } 62% { offset-distance:100% } 92%,100% { offset-distance:0%;opacity:0 } }
+    </style>
+  </defs>
+  <rect x="12" y="12" width="696" height="92" rx="18" fill="#13111c" stroke="#c49bff" stroke-opacity=".25"/>
+  <use href="#scribble" class="stroke" filter="url(#glow)"/>
+  <circle class="tip" r="5.5" fill="#fff6d5" filter="url(#glow)"/>
+  <g fill="#c49bff" font-family="monospace" font-size="13"><text x="28" y="34">✦</text><text x="675" y="91">✧</text></g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="220" viewBox="0 0 320 220" role="img" aria-labelledby="title">
+  <title id="title">Air Doodle colorful gesture line</title>
+  <defs>
+    <linearGradient id="d" x1="25" y1="110" x2="290" y2="110" gradientUnits="userSpaceOnUse"><stop stop-color="#c39bff"/><stop offset=".55" stop-color="#82ddd6"/><stop offset="1" stop-color="#f6a8d6"/></linearGradient>
+    <pattern id="g" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#c39bff" opacity=".32"/></pattern>
+  </defs>
+  <rect width="320" height="220" rx="20" fill="#1c1c29"/><rect width="320" height="220" rx="20" fill="url(#g)"/>
+  <path d="M38 145c20-30 28-68 51-65 25 3 10 69 37 69 26 0 31-88 57-84 28 4 8 81 35 79 24-2 29-46 53-43" fill="none" stroke="url(#d)" stroke-width="8" stroke-linecap="round"/>
+  <path d="M62 53l4 11 12 4-12 4-4 12-4-12-12-4 12-4 4-11z" fill="#f9cf7a"/><circle cx="269" cy="67" r="4" fill="#82ddd6"/><circle cx="246" cy="167" r="3" fill="#f6a8d6"/>
+</svg>
