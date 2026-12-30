@@ -67,10 +67,10 @@ Currently learning: **machine learning · computer vision · better ways to make
 ## 🎧 Currently listening
 
 <a href="https://open.spotify.com/user/312avtglvaknsfr4fop73bvbenji">
-  <img src="spotify-orbit.svg" alt="Animated Spotify listening card with floating original phrases and music bars" width="100%" />
+  <img src="spotify-orbit.svg" alt="Animated Spotify listening card with gently floating music notes and pulsing music bars" width="100%" />
 </a>
 
-Tap the card to visit my Spotify profile. The moving lines are original little mood notes, not song lyrics.
+Tap the card to visit my Spotify profile. Music notes float around the card while the equalizer pulses.
 
 <div align="center">
   <sub>Made with curiosity, a little code, and probably too many stars ✦</sub>

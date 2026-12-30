@@ -1,18 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="208" viewBox="0 0 960 208" role="img" aria-labelledby="title desc">
   <title id="title">Prachi's Spotify listening card</title>
-  <desc id="desc">A midnight-purple Spotify card with a glowing green play button, animated equalizer bars, and original phrases drifting like a lyric ticker.</desc>
+  <desc id="desc">A midnight-purple Spotify card with a glowing green play button, animated equalizer bars, and softly floating music notes.</desc>
   <defs>
     <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#211b36"/><stop offset="1" stop-color="#13111c"/></linearGradient>
     <linearGradient id="line" x1="0" x2="1"><stop stop-color="#7ce8ff"/><stop offset=".5" stop-color="#c49bff"/><stop offset="1" stop-color="#ff9ec7"/></linearGradient>
     <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-    <clipPath id="ticker"><rect x="260" y="56" width="626" height="105" rx="12"/></clipPath>
     <style>
       .bar { transform-box: fill-box; transform-origin: center; animation: pulse 1s ease-in-out infinite alternate; }
       .b2 { animation-delay: -.3s } .b3 { animation-delay: -.65s } .b4 { animation-delay: -.15s } .b5 { animation-delay: -.5s }
-      .track { animation: drift 12s linear infinite; }
       .note { animation: float 3.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .n2 { animation-delay: -.8s } .n3 { animation-delay: -1.6s } .n4 { animation-delay: -.4s } .n5 { animation-delay: -2.1s } .n6 { animation-delay: -1.2s } .n7 { animation-delay: -2.7s }
       @keyframes pulse { from { transform: scaleY(.35); opacity: .6 } to { transform: scaleY(1); opacity: 1 } }
-      @keyframes drift { from { transform: translateY(0) } to { transform: translateY(-104px) } }
       @keyframes float { 0%,100% { transform: translateY(0) rotate(-3deg) } 50% { transform: translateY(-5px) rotate(3deg) } }
     </style>
   </defs>
@@ -26,16 +24,15 @@
   <g transform="translate(184 163)" fill="#1ed760">
     <rect class="bar" x="0" y="-10" width="5" height="18" rx="2"/><rect class="bar b2" x="10" y="-10" width="5" height="18" rx="2"/><rect class="bar b3" x="20" y="-10" width="5" height="18" rx="2"/><rect class="bar b4" x="30" y="-10" width="5" height="18" rx="2"/><rect class="bar b5" x="40" y="-10" width="5" height="18" rx="2"/>
   </g>
-  <g clip-path="url(#ticker)" font-family="ui-monospace,Consolas,monospace" font-size="17" font-weight="600">
-    <g class="track">
-      <text x="282" y="83" fill="url(#line)">soft focus ✦ bright ideas ✦ one more little experiment ✦</text>
-      <text x="282" y="121" fill="#f0d7ff">headphones on · imagination up · let the colors flow</text>
-      <text x="282" y="159" fill="#a8efff">tiny sparks in the code · big dreams in the queue</text>
-      <text x="282" y="187" fill="url(#line)">soft focus ✦ bright ideas ✦ one more little experiment ✦</text>
-      <text x="282" y="225" fill="#f0d7ff">headphones on · imagination up · let the colors flow</text>
-      <text x="282" y="263" fill="#a8efff">tiny sparks in the code · big dreams in the queue</text>
-    </g>
+  <g font-family="'Segoe UI Symbol','Noto Music',serif" font-weight="700" text-anchor="middle">
+    <text class="note" x="586" y="82" fill="#c49bff" font-size="31">♫</text>
+    <text class="note n2" x="665" y="153" fill="#7ce8ff" font-size="25">♪</text>
+    <text class="note n3" x="733" y="91" fill="#ff9ec7" font-size="35">♬</text>
+    <text class="note n4" x="806" y="158" fill="#f0d7ff" font-size="26">♩</text>
+    <text class="note n5" x="869" y="78" fill="#c49bff" font-size="32">♫</text>
+    <text class="note n6" x="904" y="143" fill="#7ce8ff" font-size="22">♪</text>
+    <text class="note n7" x="540" y="166" fill="#ff9ec7" font-size="22">♩</text>
   </g>
-  <text class="note" x="904" y="55" fill="#ff9ec7" font-size="21">✦</text>
-  <circle cx="913" cy="167" r="3" fill="#7ce8ff" opacity=".85"/>
+  <text class="note n3" x="925" y="45" fill="#ff9ec7" font-size="19">✦</text>
+  <circle cx="524" cy="69" r="3" fill="#7ce8ff" opacity=".85"/>
 </svg>
